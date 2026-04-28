@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IMDb Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body class="dark-mode">
+  <header>
+    <div class="navbar">
+      <div class="nav-left">
+        <div class="logo"></div>
+        <div class="nav-menu" id="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+          <span class="desktop-only">Menu</span>
+        </div>
+      </div>
+      
+      <div class="nav-search">
+        <select class="search-select desktop-only">
+          <option>All</option>
+        </select>
+        <input placeholder="Search IMDb" class="search-input" id="search-input" />
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="search-results" id="search-results"></div>
+      </div>
+
+      <div class="nav-right">
+        <div id="nav-pro" class="desktop-only"></div>
+        <div class="nav-watch">
+          <span class="desktop-only divider" style="color:var(--border-color)">|</span>
+          <div class="watch-icon">
+            <i class="fa-solid fa-bookmark"></i>
+            <span class="desktop-only" id="watchlist">Watchlist</span>
+          </div>
+        </div>
+        <a href="#" class="desktop-only">Sign In</a>
+        <select id="language" name="language" class="desktop-only">
+          <option value="en">EN</option>
+          <option value="hi">HIN</option>
+        </select>
+        <button id="mode-toggle" class="mode-btn"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME VIEW -->
+    <div id="home-view">
+      <section class="hero-section">
+        <div class="hero-container">
+          <!-- Main Featured Movie -->
+          <div class="hero-main" id="hero-main" data-trailer="https://www.youtube.com/embed/5PSNL1qE6VY?autoplay=1">
+            <div class="hero-main-bg" style="background-image: url('https://m.media-amazon.com/images/M/MV5BYjhiNjBlODctY2ZiOC00YjVlLWFlNzAtNTVhNzM1YjI1NzMxXkEyXkFqcGdeQXVyMjQxNTE1MDA@._V1_FMjpg_UX1280_.jpg'); background-position: center top;"></div>
+            <div class="hero-main-content">
+              <div class="play-btn-large">
+                <i class="fa-regular fa-circle-play"></i>
+              </div>
+              <div class="hero-main-info">
+                <h2 id="main-title">Avatar: The Way of Water</h2>
+                <p>Watch the latest trailer</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Up Next List -->
+          <div class="up-next-container">
+            <div class="up-next-header">
+              <span class="up-next-title">Up next</span>
+            </div>
+            <div class="up-next-list" id="up-next-list">
+              <!-- Rendered by JS -->
+            </div>
+            <div class="up-next-nav">
+              <button id="up-next-left"><i class="fa-solid fa-chevron-up"></i></button>
+              <button id="up-next-right"><i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+            <a href="#" class="browse-trailers">Browse trailers <i class="fa-solid fa-angle-right"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Today -->
+      <section class="featured-section">
+        <h2 class="section-title">Featured today <i class="fa-solid fa-angle-right"></i></h2>
+        <div class="featured-grid">
+          <div class="featured-card">
+            <div class="featured-img" style="background-image: url('tom.png');">
+               <div class="featured-badge"><i class="fa-solid fa-list"></i> List</div>
+            </div>
+            <div class="featured-info">
+              <p>Staff Picks: What to Watch in June</p>
+              <a href="#">See our picks</a>
+            </div>
+          </div>
+          <div class="featured-card">
+            <div class="featured-img" style="background-image: url('https://image.tmdb.org/t/p/w500/uDnIdU4KGjQg7liFvb9wnALvg95.jpg'); background-position: center 20%;">
+              <div class="featured-badge"><i class="fa-solid fa-photo-film"></i> Photos</div>
+            </div>
+            <div class="featured-info">
+              <p>The Hottest Stars on IMDb</p>
+              <a href="#">See the gallery</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Explore what's streaming -->
+      <section class="streaming-section">
+        <h2 class="section-title text-accent">Explore what's streaming <i class="fa-solid fa-angle-right"></i></h2>
+        <div class="tabs">
+          <div class="tab active" data-platform="prime">PRIME VIDEO</div>
+          <div class="tab" data-platform="apple">APPLE TV</div>
+          <div class="tab" data-platform="netflix">NETFLIX</div>
+        </div>
+        <p class="tab-subtitle" id="streaming-subtitle">included with Prime</p>
+        <div class="horizontal-scroll-container" id="streaming-list">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Fan Favorites -->
+      <section class="favorites-section">
+        <h2 class="section-title text-accent">Fan favorites <i class="fa-solid fa-angle-right"></i></h2>
+        <p class="section-subtitle">This week's top TV and movies</p>
+        <div class="horizontal-scroll-container" id="favorites-list">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Top Celebrities -->
+      <section class="celebrities-section">
+        <h2 class="section-title text-accent">Born today <i class="fa-solid fa-angle-right"></i></h2>
+        <p class="section-subtitle">People born on this day</p>
+        <div class="celeb-scroll" id="celeb-list">
+           <!-- Rendered by JS -->
+        </div>
+      </section>
+    </div>
+
+    <!-- CELEBRITY DETAIL VIEW (Hidden by default) -->
+    <div id="celeb-detail-view" style="display: none;">
+      <button class="back-btn" id="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Home</button>
+      
+      <div class="celeb-header">
+        <h1 id="cd-name">Penélope Cruz</h1>
+        <div class="celeb-roles" id="cd-roles">Actress • Producer • Director</div>
+        <div class="celeb-starmeter">
+          <div class="sm-label">IMDbPro STARmeter</div>
+          <div class="sm-value"><i class="fa-solid fa-arrow-trend-down" style="color:red"></i> Top 5,000</div>
+        </div>
+      </div>
+
+      <div class="celeb-hero-grid">
+        <div class="celeb-video-main" id="cd-hero-video-box">
+          <img src="" id="cd-hero-img" class="video-poster" />
+          <div class="celeb-play-btn"><i class="fa-solid fa-play"></i></div>
+          <div class="video-title" id="cd-hero-video-title">BROKEN EMBRACES (2009)</div>
+        </div>
+        <div class="celeb-hero-side">
+          <div class="celeb-side-box">
+            <i class="fa-solid fa-video"></i>
+            <span>99+ VIDEOS</span>
+          </div>
+          <div class="celeb-side-box">
+            <i class="fa-solid fa-image"></i>
+            <span>99+ PHOTOS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="celeb-bio-section">
+        <div class="celeb-bio-text">
+          <p id="cd-bio">Known outside her native country as the "Spanish enchantress," Penélope Cruz Sánchez was born in Madrid...</p>
+        </div>
+        <div class="celeb-bio-side">
+          <div class="born-info">
+            <strong>Born</strong> <span id="cd-born-date">April 28, 1974</span>
+          </div>
+          <button class="btn-yellow"><i class="fa-solid fa-plus"></i> Add to favorite people</button>
+        </div>
+      </div>
+
+      <div class="oscar-banner">
+        <strong>Won 1 Oscar</strong> 79 wins & 173 nominations total <i class="fa-solid fa-angle-right float-right"></i>
+      </div>
+
+      <section class="celeb-photos-section">
+        <h2 class="section-title">Photos <span class="count" style="font-size:1rem; color:var(--text-muted); margin-left:10px;">1191</span> <i class="fa-solid fa-angle-right"></i></h2>
+        <div class="celeb-photos-scroll" id="cd-photos-list">
+          <!-- JS Render -->
+        </div>
+      </section>
+
+      <section class="celeb-knownfor-section">
+        <h2 class="section-title">Known for</h2>
+        <div class="known-for-grid" id="cd-knownfor-list">
+          <!-- JS Render -->
+        </div>
+      </section>
+
+      <section class="celeb-credits-section">
+        <h2 class="section-title">Credits</h2>
+        <div class="credits-filters">
+          <div class="c-filter active">Actress • 99</div>
+          <div class="c-filter">Producer • 6</div>
+          <div class="c-filter">Director • 3</div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Trailer Modal -->
+  <div id="trailer-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" id="close-modal">&times;</span>
+      <img id="modal-image" src="" alt="Full frame photo" style="display:none; max-width: 100%; max-height: 80vh; margin: 0 auto; border-radius: 8px;">
+      <div class="iframe-container" style="display: flex; flex-direction: column; justify-content: center; align-items: center; background-color: #181818; color: white; border-radius: 12px; max-width: 400px; padding: 50px 20px; margin: 0 auto; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.8); padding-bottom: 50px;">
+        <i class="fa-brands fa-youtube" style="color: #ff0000; font-size: 5rem; margin-bottom: 20px;"></i>
+        <h2 style="margin-bottom: 25px; font-weight: normal; font-size: 1.6rem;">Watch on YouTube</h2>
+        <a id="fallback-trailer-btn" href="#" target="_blank" style="background: #f5c518; color: #000; padding: 12px 30px; border-radius: 6px; text-decoration: none; font-size: 1.1rem; font-weight: bold; transition: opacity 0.2s;">Click here <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 8px;"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
