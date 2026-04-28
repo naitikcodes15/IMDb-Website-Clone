@@ -1,8 +1,8 @@
 // Mock Data for the application
 const movies = [
-  { id: 1, title: "The Summer I Turned Pretty", image: "image1.jpg", duration: "2:10", trailerUrl: "https://www.youtube.com/embed/FfAfsGAAJ30" },
-  { id: 2, title: "Star Wars: The Last Jedi", image: "image2.jpg", duration: "2:32", trailerUrl: "https://www.youtube.com/embed/Q0CbN8sfihY" },
-  { id: 3, title: "In Your Dreams", image: "image3.jpg", duration: "1:45", trailerUrl: "https://www.youtube.com/embed/8oERu2PXYb0" }
+  { id: 1, title: "The Summer I Turned Pretty", image: "assets/images/image1.jpg", duration: "2:10", trailerUrl: "https://www.youtube.com/embed/FfAfsGAAJ30" },
+  { id: 2, title: "Star Wars: The Last Jedi", image: "assets/images/image2.jpg", duration: "2:32", trailerUrl: "https://www.youtube.com/embed/Q0CbN8sfihY" },
+  { id: 3, title: "In Your Dreams", image: "assets/images/image3.jpg", duration: "1:45", trailerUrl: "https://www.youtube.com/embed/8oERu2PXYb0" }
 ];
 
 const streamingMovies = {
@@ -38,16 +38,16 @@ const celebrities = [
     id: "penelope", 
     name: "Penélope Cruz", 
     age: 50, 
-    image: "image1.jpg",
+    image: "assets/images/image1.jpg",
     roles: "Actress • Producer • Director",
     bio: `Known outside her native country as the "Spanish enchantress," Penélope Cruz Sánchez was born in Madrid to Eduardo Cruz, a retailer, and Encarna Sánchez, a hairdresser. As a toddler, she was already a compulsive performer, re-enacting TV commercials for her family's amusement, but she decided to focus her energies on dance.`,
     bornDate: "April 28, 1974",
     starmeter: "Top 5,000",
     heroVideo: "https://www.youtube.com/embed/0B293T8jYyk",
-    heroPoster: "image1.jpg",
+    heroPoster: "assets/images/image1.jpg",
     heroTitle: "BROKEN EMBRACES (2009)",
     photos: [
-      "image1.jpg",
+      "assets/images/image1.jpg",
       "https://image.tmdb.org/t/p/original/fl0Mx91l950V5qKfX1nhNgxaVwP.jpg",
       "https://image.tmdb.org/t/p/original/4etspxiOqhoIrlVuLmMrt6z17AL.jpg",
       "https://media.themoviedb.org/t/p/w500/eZDxWKfCYxUE53Ke02AE5yjU1o0.jpg",
@@ -63,16 +63,16 @@ const celebrities = [
     id: "ana", 
     name: "Ana de Armas", 
     age: 35, 
-    image: "armas.png",
+    image: "assets/images/armas.png",
     roles: "Actress • Producer",
     bio: "Ana Celia de Armas Caso is a Cuban and Spanish actress. She began her career in Cuba and had a starring role in the romantic drama Una rosa de Francia (2006). She starred in Blade Runner 2049, Knives Out, and No Time to Die.",
     bornDate: "April 30, 1988",
     starmeter: "Top 500",
     heroVideo: "https://www.youtube.com/embed/qGQIOTJ5Ols",
-    heroPoster: "armas.png",
+    heroPoster: "assets/images/armas.png",
     heroTitle: "KNIVES OUT (2019)",
     photos: [
-      "armas.png",
+      "assets/images/armas.png",
       "https://image.tmdb.org/t/p/original/8F6ziFZaK71L3rFeDIc4aAkPZPv.jpg",
       "https://image.tmdb.org/t/p/original/bDV6fIgZptJYXfcBWXkgFniB41.jpg",
       "https://image.tmdb.org/t/p/original/oNrJt9NZ1JBCLwG76Lj8L01a3Bn.jpg",
@@ -80,7 +80,7 @@ const celebrities = [
       "https://image.tmdb.org/t/p/original/nEacV1wuUHV6eUyErGBhniJ85JY.jpg"
     ],
     knownFor: [
-      { title: "Knives Out", role: "Marta Cabrera", year: "2019", rating: "7.9", image: "armas.png" },
+      { title: "Knives Out", role: "Marta Cabrera", year: "2019", rating: "7.9", image: "assets/images/armas.png" },
       { title: "Blade Runner 2049", role: "Joi", year: "2017", rating: "8.0", image: "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg" }
     ]
   },
@@ -88,16 +88,16 @@ const celebrities = [
     id: "tom", 
     name: "Tom Holland", 
     age: 27, 
-    image: "tom.png",
+    image: "assets/images/tom.png",
     roles: "Actor",
     bio: "Thomas Stanley Holland is an English actor. His accolades include a British Academy Film Award, three Saturn Awards, a Guinness World Record and an appearance on the Forbes 30 Under 30 Europe list.",
     bornDate: "June 1, 1996",
     starmeter: "Top 100",
     heroVideo: "https://www.youtube.com/embed/JfVOs4VSpmA",
-    heroPoster: "tom.png",
+    heroPoster: "assets/images/tom.png",
     heroTitle: "SPIDER-MAN: NO WAY HOME (2021)",
     photos: [
-      "tom.png",
+      "assets/images/tom.png",
       "https://www.themoviedb.org/t/p/original/l6zPRmg8NI7Y65G5GUqwvjxFdsx.jpg",
       "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/l6zPRmg8NI7Y65G5GUqwvjxFdsx.jpg",
       "https://www.themoviedb.org/t/p/original/ip7aXVH8s6wXv8cY6KI14OZgCI8.jpg",
@@ -105,7 +105,7 @@ const celebrities = [
       "https://image.tmdb.org/t/p/original/bBRlrpJm9XkNSg0YT5LCaxqoFMX.jpg"
     ],
     knownFor: [
-      { title: "Spider-Man: No Way Home", role: "Peter Parker", year: "2021", rating: "8.2", image: "tom.png" },
+      { title: "Spider-Man: No Way Home", role: "Peter Parker", year: "2021", rating: "8.2", image: "assets/images/tom.png" },
       { title: "Uncharted", role: "Nathan Drake", year: "2022", rating: "6.3", image: "https://image.tmdb.org/t/p/w500/rJHC1RUORcgJZIRCRCGpm3IvRZA.jpg" }
     ]
   },
@@ -113,23 +113,23 @@ const celebrities = [
     id: "sydney", 
     name: "Sydney Sweeney", 
     age: 26, 
-    image: "sweeney.png",
+    image: "assets/images/sweeney.png",
     roles: "Actress • Producer",
     bio: "Sydney Bernice Sweeney is an American actress. She first gained attention for her appearances in the television series Everything Sucks! and The Handmaid's Tale, and the miniseries Sharp Objects.",
     bornDate: "September 12, 1997",
     starmeter: "Top 50",
     heroVideo: "https://www.youtube.com/embed/1L6lC5I8WJQ",
-    heroPoster: "sweeney.png",
+    heroPoster: "assets/images/sweeney.png",
     heroTitle: "EUPHORIA (2019)",
     photos: [
-      "sweeney.png",
+      "assets/images/sweeney.png",
       "https://image.tmdb.org/t/p/original/k9IIQOvktdzUx1St25W8Cdld4Oc.jpg",
       "https://media.themoviedb.org/t/p/w500/uDnIdU4KGjQg7liFvb9wnALvg95.jpg",
       "https://media.themoviedb.org/t/p/w138_and_h175_face/lkEC9xM133h2f8wmp8CpyLr3JNq.jpg",
       "https://media.themoviedb.org/t/p/w138_and_h175_face/uDnIdU4KGjQg7liFvb9wnALvg95.jpg"
     ],
     knownFor: [
-      { title: "Euphoria", role: "Cassie Howard", year: "2019", rating: "8.3", image: "sweeney.png" },
+      { title: "Euphoria", role: "Cassie Howard", year: "2019", rating: "8.3", image: "assets/images/sweeney.png" },
       { title: "The White Lotus", role: "Olivia Mossbacher", year: "2021", rating: "7.9", image: "https://image.tmdb.org/t/p/w500/gO9ZKwKhdHofkS5L126L87Xk20K.jpg" }
     ]
   },
@@ -137,23 +137,23 @@ const celebrities = [
     id: "dakota", 
     name: "Dakota Johnson", 
     age: 34, 
-    image: "dakota.jpg",
+    image: "assets/images/dakota.jpg",
     roles: "Actress • Producer",
     bio: "Dakota Mayi Johnson is an American actress. The daughter of actors Don Johnson and Melanie Griffith, she made her film debut at age ten with a minor role in Crazy in Alabama.",
     bornDate: "October 4, 1989",
     starmeter: "Top 200",
     heroVideo: "https://www.youtube.com/embed/SceZQhQ7tFk",
-    heroPoster: "dakota.jpg",
+    heroPoster: "assets/images/dakota.jpg",
     heroTitle: "FIFTY SHADES OF GREY (2015)",
     photos: [
-      "dakota.jpg",
+      "assets/images/dakota.jpg",
       "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/vxtcQpC6ru8uWkse6LegBQjk4zT.jpg",
       "https://image.tmdb.org/t/p/original/qFek0KqpaPV5mVyHHNfAapDE9Tj.jpg",
       "https://image.tmdb.org/t/p/original/rtxJfCCLdp1oi7bQ1ENVZRRkrJ5.jpg",
       "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/oIvZ7a9BDYlDyDSomHMFsU3Xoyi.jpg"
     ],
     knownFor: [
-      { title: "Fifty Shades of Grey", role: "Anastasia Steele", year: "2015", rating: "4.2", image: "dakota.jpg" }
+      { title: "Fifty Shades of Grey", role: "Anastasia Steele", year: "2015", rating: "4.2", image: "assets/images/dakota.jpg" }
     ]
   }
 ];
