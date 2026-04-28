@@ -1,5 +1,7 @@
 # IMDb Website Clone
 
+**Live Demo:** [https://imdb-website-clone.vercel.app/](https://imdb-website-clone.vercel.app/)
+
 A frontend clone of the IMDb homepage built using vanilla HTML, CSS, and JavaScript. 
 
 ## Core Web Dev Features
